@@ -1,13 +1,9 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { FiLinkedin, FiMail, FiPhone, FiDownload, FiAward, FiTrendingUp, FiCode, FiDatabase, FiBriefcase, FiUsers, FiBook } from 'react-icons/fi';
+import { FiLinkedin, FiMail, FiDownload, FiAward, FiTrendingUp, FiCode, FiDatabase, FiBriefcase, FiUsers, FiBook } from 'react-icons/fi';
 import PortfolioStatus from '../components/PortfolioStatus';
 import { usePortfolio } from '../utils/portfolio';
-
-// Kept out of the public JSON endpoint on purpose.
-const phone = '(980) 250-9513';
-const phoneHref = `tel:+1${phone.replace(/\D/g, '')}`;
 
 const achievementIcons = {
   'trending-up': FiTrendingUp,
@@ -79,10 +75,6 @@ function Resume() {
               {contact.linkedin.replace('https://', '')}
             </a>
             <span>|</span>
-            <a href={phoneHref} className="hover:text-white dark:hover:text-white transition-colors">
-              {phone}
-            </a>
-            <span>|</span>
             <a href={`mailto:${contact.email}`} className="hover:text-white dark:hover:text-white transition-colors">
               {contact.email}
             </a>
@@ -107,15 +99,6 @@ function Resume() {
             >
               <FiMail />
               <span>Email</span>
-            </motion.a>
-            <motion.a
-              href={phoneHref}
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
-              className="px-6 py-3 bg-white/10 backdrop-blur-md rounded-xl text-white font-semibold flex items-center space-x-2 hover:bg-white/20 transition-all border border-white/20"
-            >
-              <FiPhone />
-              <span>Call</span>
             </motion.a>
             <motion.a
               href={resume.downloadUrl}
