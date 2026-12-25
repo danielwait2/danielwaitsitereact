@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "id": "claudia-reads-tiny-turtle",
+      "type": "youtube",
+      "title": "Claudia Reads Tiny Turtle by Daniel",
+      "description": "Tiny Turtle is a book written by Daniel Wait in 2010 in 3rd grade. Chill it was my first publication. Only one copy ever made. Get yours today: $2,000,000 OBO",
+      "videoId": "VLDgn9suEs0"
+    },
+    {
+      "id": "camera-basics",
+      "type": "youtube",
+      "title": "Camera Basics",
+      "description": "This video is about aperture, ISO, and shutter speed basics. Music- Royalty free- hotshot- scott holmes",
+      "videoId": "fI-6iZ5MHaI"
+    }
+  ],
+  "resume": {
+    "name": "Scott (Daniel) Wait II",
+    "contact": {
+      "linkedin": "https://www.linkedin.com/in/danielwait2",
+      "email": "danielwait1216@gmail.com"
+    },
+    "downloadUrl": "https://byu-my.sharepoint.com/:w:/g/personal/wait2_byu_edu/EUWZCsUK-p9KjOc1X0QGBkoByWfEruMDmnARUTYZxVpupQ?e=sIcjBs",
+    "summary": "Product Manager and Technology Consultant with proven track record delivering revenue growth and operational efficiency. Currently pursuing Master of Science in Information Systems Management at BYU Marriott School with 3.95 GPA. Expert in product strategy, data analytics, automation, and cross-functional team leadership.",
+    "achievements": [
+      {
+        "icon": "trending-up",
+        "title": "$500K+ Monthly Recurring Revenue",
+        "description": "Secured 50% more Fortune 500 clients at Red Ventures"
+      },
+      {
+        "icon": "code",
+        "title": "$900K Projected Annual Revenue Growth",
+        "description": "Boosted funnel efficiency 150% through automation and AI"
+      },
+      {
+        "icon": "award",
+        "title": "3.95 GPA | 4.00 Major GPA",
+        "description": "ACT 34 Superscore (99th percentile) | Dean's List 2023-2026"
+      },
+      {
+        "icon": "database",
+        "title": "30+ Hours Saved Weekly",
+        "description": "Automated scheduling algorithms and business processes"
+      }
+    ],
+    "education": [
+      {
+        "school": "Brigham Young University — Marriott School of Business",
+        "degree": "Master of Science Information Systems Management",
+        "location": "Provo, UT",
+        "dates": "Expected April 2027",
+        "scores": ["GPA 3.95", "Major GPA 4.00", "ACT 34 Superscore (99th percentile)"],
+        "honors": ["Academic Scholarship 2022-2026", "BYU Marriott School Dean's List 2023-2026"],
+        "activities": [
+          { "name": "Product Management Association" },
+          {
+            "name": "Association for Information Systems",
+            "note": "AI Governance Case Competition Finalist (2024)"
+          }
+        ],
+        "coursework": [
+          "Product Management",
+          "SQL",
+          "Python",
+          "Tableau",
+          "Power BI",
+          "Generative AI",
+          "Advanced Excel",
+          "Data Wrangling",
+          "Data Analytics (pandas, NumPy, etc.)",
+          "Machine Learning",
+          "Artificial Intelligence"
+        ],
+        "certifications": ["Professional Scrum Master I", "Certified Red Ventures Analyst"]
+      }
+    ],
+    "experience": [
+      {
+        "organization": "Red Ventures – Sage Home Loans",
+        "role": "Product Manager Intern",
+        "location": "Charlotte, NC",
+        "dates": "Jun 2025 - Aug 2025",
+        "bullets": [
+          {
+            "text": "Directed cross-functional agile teams to deliver customer experience improvements, securing 50% more Fortune 500 clients and generating $500K+ in monthly recurring revenue",
+            "highlights": ["50% more Fortune 500 clients", "$500K+ in monthly recurring revenue"]
+          },
+          {
+            "text": "Owned end-to-end lifecycle of application improvements, boosting funnel efficiency 150% and unlocking $900K projected annual revenue growth through automation, artificial intelligence, and third-party API integration",
+            "highlights": ["150%", "$900K projected annual revenue growth"]
+          },
+          {
+            "text": "Led and automated tailored weekly reports to 30+ stakeholders, guiding strategic decisions concerning largest Fortune 500 client",
+            "highlights": []
+          }
+        ]
+      },
+      {
+        "organization": "Wait Works LLC",
+        "role": "Founder/ Technology Consultant",
+        "location": "Provo, UT",
+        "dates": "Aug 2024 - Present",
+        "bullets": [
+          {
+            "text": "Automated booking systems and marketing flows, leading implementation team to cutting admin costs 35% and generating $80K in off-peak revenue",
+            "highlights": ["35%", "$80K in off-peak revenue"]
+          },
+          {
+            "text": "Delivered digital overhauls for 3 surgical centers, increasing online visibility 250% and reducing lost leads by 70%",
+            "highlights": ["250%", "70%"]
+          },
+          {
+            "text": "Implemented funnel analytics to identify where customers dropped off, then prioritized features like pre-filled, boosting adoption and saving staff 10+ hours/week",
+            "highlights": ["10+ hours/week"]
+          }
+        ]
+      },
+      {
+        "organization": "Missionary Training Center",
+        "role": "Product Manager",
+        "location": "Provo, UT",
+        "dates": "Feb 2024 – Nov 2024",
+        "bullets": [
+          {
+            "text": "Owned roadmap and execution for volunteer scheduling system (150+ daily schedules), leveraging SQL & Power Platform",
+            "highlights": []
+          },
+          {
+            "text": "Planned and automated scheduling algorithms, saving 30+ hours per week and increasing operational efficiency",
+            "highlights": ["30+ hours per week"]
+          },
+          {
+            "text": "Led a 5-person cross-functional team with Jira in agile cycles, delivering business operations improvements and advocating for stakeholder needs during daily scrums",
+            "highlights": []
+          }
+        ]
+      }
+    ],
+    "leadership": [
+      {
+        "organization": "Association for Information Systems",
+        "role": "Junior Core Mentor",
+        "location": "Provo, UT",
+        "dates": "September 2025 - Present",
+        "bullets": [
+          {
+            "text": "Mentored 4 Information System students through bi-weekly check-ins, offering guidance on projects, recruiting, and networking",
+            "highlights": []
+          },
+          {
+            "text": "Provided internship recruiting support that helped mentees secure interviews and build career readiness",
+            "highlights": []
+          }
+        ]
+      },
+      {
+        "organization": "The Church of Jesus Christ of Latter-day Saints",
+        "role": "Volunteer Representative – Spanish Speaker",
+        "location": "Baltimore, MD",
+        "dates": "May 2021 - May 2023",
+        "bullets": [
+          {
+            "text": "Led 25+ volunteers and taught 100+ families from 21 counties self-reliance and English, driving community growth and service",
+            "highlights": []
+          },
+          {
+            "text": "Delivered 1200+ theological and educational lessons in Spanish, strengthening leadership, stability, and self-sufficiency",
+            "highlights": []
+          }
+        ]
+      }
+    ],
+    "additionalLeadership": "Eagle Scout; Assistant Head Swim Coach; Ultimate Frisbee Team Captain, Just Serve Volunteer, Local Church Minister",
+    "skills": [
+      {
+        "category": "Product Management",
+        "text": "Product strategy, roadmap & backlog ownership, KPIs, CX optimization, product discovery, GTM strategy, PSM 1"
+      },
+      {
+        "category": "Agile & Leadership",
+        "text": "Professional Scrum Master I, cross-functional team leadership, stakeholder engagement, Jira"
+      },
+      {
+        "category": "Data & Analytics",
+        "text": "SQL, Python (pandas, NumPy), Tableau, Power BI, Advanced Excel, product analytics, A/B testing, statistical modeling (XGBoost, Random Forest, seaborn)"
+      },
+      {
+        "category": "Technical Knowledge",
+        "text": "APIs, cloud computing (AWS: EC2, RDS), ASP.NET Core MVC, C#, JavaScript, Microsoft Power Platform, HTML/CSS, VBA, Linux, Cursor, Personal Website: danielwait.com"
+      },
+      {
+        "category": "Personal",
+        "text": "Enjoy Formula 1 Racing, Ultimate Frisbee, Golf, and Hiking (Mt. Kilimanjaro, Grand Canyon)"
+      }
+    ]
+  }
+}

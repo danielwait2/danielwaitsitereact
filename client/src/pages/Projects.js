@@ -2,22 +2,14 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { FiYoutube } from 'react-icons/fi';
-
-const projects = [
-  {
-    title: 'Claudia Reads Tiny Turtle by Daniel',
-    description: 'Tiny Turtle is a book written by Daniel Wait in 2010 in 3rd grade. Chill it was my first publication. Only one copy ever made. Get yours today: $2,000,000 OBO',
-    videoId: 'VLDgn9suEs0',
-  },
-  {
-    title: 'Camera Basics',
-    description: 'This video is about aperture, ISO, and shutter speed basics. Music- Royalty free- hotshot- scott holmes',
-    videoId: 'fI-6iZ5MHaI',
-  },
-];
+import PortfolioStatus from '../components/PortfolioStatus';
+import { usePortfolio } from '../utils/portfolio';
 
 function Projects() {
+  const { data, error } = usePortfolio();
   const [ref, inView] = useInView({ triggerOnce: true, threshold: 0.1 });
+
+  if (!data) return <PortfolioStatus error={error} />;
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900 py-20">
@@ -42,9 +34,9 @@ function Projects() {
         </div>
 
         <div className="space-y-12">
-          {projects.map((project, index) => (
+          {data.projects.map((project, index) => (
             <motion.div
-              key={index}
+              key={project.id}
               initial={{ opacity: 0, y: 20 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
               transition={{ delay: index * 0.2 }}
