@@ -5,6 +5,10 @@ import { FiLinkedin, FiMail, FiPhone, FiDownload, FiAward, FiTrendingUp, FiCode,
 import PortfolioStatus from '../components/PortfolioStatus';
 import { usePortfolio } from '../utils/portfolio';
 
+// Kept out of the public JSON endpoint on purpose.
+const phone = '(980) 250-9513';
+const phoneHref = `tel:+1${phone.replace(/\D/g, '')}`;
+
 const achievementIcons = {
   'trending-up': FiTrendingUp,
   code: FiCode,
@@ -59,7 +63,6 @@ function Resume() {
 
   const { resume } = data;
   const { contact } = resume;
-  const phoneHref = `tel:+1${contact.phone.replace(/\D/g, '')}`;
 
   return (
     <>
@@ -77,7 +80,7 @@ function Resume() {
             </a>
             <span>|</span>
             <a href={phoneHref} className="hover:text-white dark:hover:text-white transition-colors">
-              {contact.phone}
+              {phone}
             </a>
             <span>|</span>
             <a href={`mailto:${contact.email}`} className="hover:text-white dark:hover:text-white transition-colors">
